@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://incellderm-reviews.vercel.app/sitemap.xml
