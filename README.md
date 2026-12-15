@@ -1,0 +1,1 @@
+Upload the contents of this folder to the repository root. Deploy as a static site on Vercel (Framework Preset: Other, no build command). GitHub Pages also works with relative links. Add canonical URLs, sitemap and Search Console verification after the final domain is known. Country list is illustrative; verify against official selector before expanding.
